@@ -306,7 +306,7 @@ Distributed under the MIT License. See [LICENSE](LICENSE) for more information.
 
 ## Author
 
-**Sarvesh Kumar Sharma**
+**Srushti Santosh Gujar**
 
 - GitHub: [@shsarv](https://github.com/shsarv)
 - LinkedIn: [in/shsarv](https://linkedin.com/in/shsarv)
